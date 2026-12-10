@@ -4,3 +4,5 @@ ng3decrypt.py can encrypt and decrypt Gamecube games. Games on the HDD are store
 
 A WIP python tool will be published shortly that can read data from and write data to the MSA-500, as well as launch games and (maybe) back up saves.
 More info about the functionality can be found in the 'Opcodes' section of the above wiki article.
+
+Months of work went into this project, but much of the reverse engineering on this project was done with the assistance of AI.
